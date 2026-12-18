@@ -9,7 +9,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-**[▶ Live demo](https://faiaz00.github.io/javascript-course/)**
+**[▶ Live demo](https://faiaz00.github.io/JavaScript-Course/)**
 
 </div>
 
@@ -31,7 +31,7 @@
 No build step and no dependencies:
 
 ```bash
-git clone https://github.com/Faiaz00/javascript-course.git
+git clone https://github.com/Faiaz00/JavaScript-Course.git
 cd javascript-course
 open index.html        # Windows: start index.html, Linux: xdg-open index.html
 ```
